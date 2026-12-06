@@ -35,6 +35,7 @@ It is built to **prove that a project works offline**: every starter check, pack
 - [Project layout](#project-layout)
 - [Known limitations](#known-limitations)
 - [Credits and licences](#credits-and-licences)
+- [License](#license)
 
 ## Screens
 
@@ -313,3 +314,7 @@ Devline bundles or downloads work from many projects; each keeps its own licence
 - **Core:** Rust crates listed in `core/Cargo.lock`, including [rusqlite](https://github.com/rusqlite/rusqlite) with bundled SQLite, [clap](https://github.com/clap-rs/clap) and [html5ever](https://github.com/servo/html5ever) ([notices](third-party/CARGO.md)).
 - **App:** [Sparkle 2.10.1](https://github.com/sparkle-project/Sparkle) (MIT, [licence](third-party/sparkle/LICENSE)) and [Highlight.js 11.12.0](https://github.com/highlightjs/highlight.js) (BSD-3-Clause, [licence](third-party/highlight.js/LICENSE)).
 - **DevDocs** imports use snapshots published by [DevDocs](https://github.com/freeCodeCamp/devdocs#copyright--license), which keep their original publishers' terms. **SwiftUI** references are extracted locally from Apple's SDK under the [Xcode and Apple SDK agreement](https://www.apple.com/legal/sla/docs/xcode.pdf).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Bundled third-party documentation, starters and service images keep their own licences.
